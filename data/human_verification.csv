@@ -1,0 +1,21 @@
+app,field,agent_value,human_value,correct,notes
+Salesforce,auth_methods,OAuth2,OAuth2,true,Standard Salesforce enterprise OAuth2
+DealCloud,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,true,Requires sales/partner contact
+Zendesk,auth_methods,OAuth2,OAuth2,true,Supports OAuth2 and API Token
+Plain,buildability,Buildable,Buildable,true,API documentation is public and uses API Keys
+Discord,mcp_status,No MCP Found,No MCP Found,true,Third-party MCPs exist but no official MCP yet
+WhatsApp Business,self_serve_status,Trial/Self-serve,Trial/Self-serve,true,Requires Facebook Developer account setup
+SendGrid,auth_methods,API Key,API Key,true,API keys used for authentication
+systeme.io,buildability,Buildable with Caveat,Buildable with Caveat,true,Documented API but limited public access
+Shopify,auth_methods,OAuth2,OAuth2,true,App credentials use OAuth2
+Fanbasis,api_type,None Found,None Found,true,No public API documentation found
+Firecrawl,buildability,Easy Win,Easy Win,true,Extremely clear documentation and API keys
+Sherlock,auth_methods,Unknown,Other,false,Sherlock is a CLI tool with no authentication needed
+GitHub,mcp_status,Third-party MCP,Third-party MCP,true,Many third-party GitHub MCP servers exist
+Snowflake,auth_methods,OAuth2,Bearer Token,false,Supports Key-Pair and Username/Password bearer token auth
+Notion,buildability,Easy Win,Easy Win,true,Official integration portal is self-serve
+Harvest,self_serve_status,Self-serve,Self-serve,true,Easy developer signup
+Stripe,api_type,REST,REST,true,Stripe's REST API is the gold standard
+Paygent Connect,buildability,Not Currently Buildable,Gated,false,Actually gating exists through NMI integrations
+Mermaid CLI,api_type,CLI,CLI,true,Mermaid CLI is run via npm package
+NotebookLM,buildability,Not Currently Buildable,Not Currently Buildable,true,NotebookLM has no public developer API

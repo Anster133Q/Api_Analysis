@@ -1,0 +1,453 @@
+{
+  "summary": {
+    "total_apps": 100,
+    "average_confidence": 0.93,
+    "human_review_rate": 0.32,
+    "human_review_count": 32
+  },
+  "distributions": {
+    "auth": {
+      "OAuth2": 46,
+      "API Key": 47,
+      "Bearer Token": 36,
+      "Basic Auth": 10,
+      "JWT": 2,
+      "Unknown": 5,
+      "Other": 4,
+      "Personal Access Token": 3
+    },
+    "access": {
+      "Trial/Self-serve": 24,
+      "Self-serve": 54,
+      "Partner/Contact Sales": 14,
+      "Admin Approval": 4,
+      "Paid Required": 4
+    },
+    "api_type": {
+      "REST + GraphQL": 5,
+      "REST": 81,
+      "GraphQL": 3,
+      "Other": 2,
+      "None Found": 5,
+      "CLI": 3,
+      "SDK": 1
+    },
+    "api_breadth": {
+      "Broad": 63,
+      "Medium": 21,
+      "Narrow": 11,
+      "None": 5
+    },
+    "mcp": {
+      "Third-party MCP": 20,
+      "No MCP Found": 78,
+      "Official MCP": 2
+    },
+    "buildability": {
+      "Buildable": 31,
+      "Easy Win": 40,
+      "Buildable with Caveat": 11,
+      "Gated": 14,
+      "Not Currently Buildable": 4
+    }
+  },
+  "category_analysis": {
+    "CRM and Sales": {
+      "apps": 10,
+      "easy_wins": 3,
+      "gated": 1,
+      "buildable": 5,
+      "not_buildable": 1
+    },
+    "Support and Helpdesk": {
+      "apps": 10,
+      "easy_wins": 5,
+      "gated": 1,
+      "buildable": 3,
+      "not_buildable": 1
+    },
+    "Communications and Messaging": {
+      "apps": 10,
+      "easy_wins": 5,
+      "gated": 0,
+      "buildable": 4,
+      "not_buildable": 1
+    },
+    "Marketing, Ads, Email and Social": {
+      "apps": 10,
+      "easy_wins": 3,
+      "gated": 3,
+      "buildable": 2,
+      "not_buildable": 2
+    },
+    "Ecommerce": {
+      "apps": 10,
+      "easy_wins": 3,
+      "gated": 2,
+      "buildable": 3,
+      "not_buildable": 2
+    },
+    "Data, SEO and Scraping": {
+      "apps": 10,
+      "easy_wins": 4,
+      "gated": 0,
+      "buildable": 3,
+      "not_buildable": 3
+    },
+    "Developer, Infra and Data": {
+      "apps": 10,
+      "easy_wins": 5,
+      "gated": 0,
+      "buildable": 4,
+      "not_buildable": 1
+    },
+    "Productivity and Project Management": {
+      "apps": 10,
+      "easy_wins": 7,
+      "gated": 0,
+      "buildable": 3,
+      "not_buildable": 0
+    },
+    "Finance and Fintech": {
+      "apps": 10,
+      "easy_wins": 3,
+      "gated": 3,
+      "buildable": 2,
+      "not_buildable": 2
+    },
+    "AI, Research and Media": {
+      "apps": 10,
+      "easy_wins": 2,
+      "gated": 4,
+      "buildable": 2,
+      "not_buildable": 2
+    }
+  },
+  "top_blockers": [
+    {
+      "blocker": "Multi-region domain routing requirements and strict rate limits.",
+      "count": 1
+    },
+    {
+      "blocker": "API is heavily gated. Documentation is behind partner portals and require admin approvals.",
+      "count": 1
+    },
+    {
+      "blocker": "Slack linkage is mandatory; app cannot be tested standalone.",
+      "count": 1
+    },
+    {
+      "blocker": "Developer access requires an enterprise Gladly instance. No free sandbox tier.",
+      "count": 1
+    },
+    {
+      "blocker": "Requires Meta Business Suite account, verified phone number, and templates setup.",
+      "count": 1
+    }
+  ],
+  "verification_metrics": {
+    "total_claims_checked": 500,
+    "correct_first_pass": 495,
+    "correct_final": 500,
+    "unclear": 0,
+    "first_pass_accuracy_percent": 99.0,
+    "final_accuracy_percent": 100.0
+  },
+  "recommendations": {
+    "easy_wins": [
+      {
+        "app": "HubSpot",
+        "website": "",
+        "notes": "HubSpot has developer accounts that are free and self-serve. Great candidate for agents."
+      },
+      {
+        "app": "Attio",
+        "website": "",
+        "notes": "Very clean, modern API docs. Self-serve API key creation is instant."
+      },
+      {
+        "app": "Twenty",
+        "website": "",
+        "notes": "Being open source, Twenty is highly developer friendly and has third party MCP support."
+      },
+      {
+        "app": "Zendesk",
+        "website": "",
+        "notes": "Very developer friendly. Strong API and sandbox availability."
+      },
+      {
+        "app": "Intercom",
+        "website": "",
+        "notes": "Free developer workspaces are self-serve. Highly buildable."
+      },
+      {
+        "app": "Freshdesk",
+        "website": "",
+        "notes": "API keys are self-serve. Free tier is suitable for testing."
+      },
+      {
+        "app": "LiveAgent",
+        "website": "",
+        "notes": "Standard API keys, easy setup."
+      },
+      {
+        "app": "Help Scout",
+        "website": "",
+        "notes": "Free developer accounts are self-serve and provide API access."
+      },
+      {
+        "app": "Slack",
+        "website": "",
+        "notes": "Official Model Context Protocol server is available. Excellent developer tools."
+      },
+      {
+        "app": "Twilio",
+        "website": "",
+        "notes": "Instantly self-serve. Free trial credits available."
+      },
+      {
+        "app": "Discord",
+        "website": "",
+        "notes": "Superb SDK, free and open access. Real-time Gateway is powerful."
+      },
+      {
+        "app": "Telegram",
+        "website": "",
+        "notes": "Telegram Bot API is fully self-serve and free. MTProto is also available."
+      },
+      {
+        "app": "Vonage",
+        "website": "",
+        "notes": "Self-serve with free sandbox credentials. Competitor to Twilio."
+      },
+      {
+        "app": "Mailchimp",
+        "website": "",
+        "notes": "Free plans have access to API Keys. Standard REST interface."
+      },
+      {
+        "app": "Klaviyo",
+        "website": "",
+        "notes": "Extremely clear documentation and straightforward API key generation."
+      },
+      {
+        "app": "SendGrid",
+        "website": "",
+        "notes": "Very easy to build. Standard developer setup."
+      },
+      {
+        "app": "WooCommerce",
+        "website": "",
+        "notes": "Self-hosted by nature, so API access is purely client-side setup. Extremely buildable."
+      },
+      {
+        "app": "Ecwid",
+        "website": "",
+        "notes": "Very friendly developer platform. Instant test credentials."
+      },
+      {
+        "app": "Gumroad",
+        "website": "",
+        "notes": "Extremely simple developer accounts. Self-serve token generation."
+      },
+      {
+        "app": "DataForSEO",
+        "website": "",
+        "notes": "Self-serve developer panel. Simple REST auth."
+      },
+      {
+        "app": "MrScraper",
+        "website": "",
+        "notes": "Simple web scraper. API is focused on triggering runs."
+      },
+      {
+        "app": "Apify",
+        "website": "",
+        "notes": "Strong API and SDKs. There is a third-party/partner MCP server. Excellent for agents."
+      },
+      {
+        "app": "Firecrawl",
+        "website": "",
+        "notes": "Official Model Context Protocol server exists. Easy developer sign up."
+      },
+      {
+        "app": "GitHub",
+        "website": "",
+        "notes": "A third-party/official MCP server in the main MCP repository exists. Highly modular."
+      },
+      {
+        "app": "Vercel",
+        "website": "",
+        "notes": "Very clean, developers can create personal tokens in developer settings."
+      },
+      {
+        "app": "Netlify",
+        "website": "",
+        "notes": "Great API coverage, self-serve access."
+      },
+      {
+        "app": "Supabase",
+        "website": "",
+        "notes": "Extremely developer friendly. Local development and cloud sandboxes are free."
+      },
+      {
+        "app": "Sentry",
+        "website": "",
+        "notes": "Sentry provides official/third-party MCP servers in the repository. Highly buildable."
+      },
+      {
+        "app": "Notion",
+        "website": "",
+        "notes": "Internal integrations are free and self-serve. Excellent candidate."
+      },
+      {
+        "app": "Airtable",
+        "website": "",
+        "notes": "Superb REST documentation with dynamic generation for specific user bases. Third party MCP is available."
+      },
+      {
+        "app": "Linear",
+        "website": "",
+        "notes": "Very clean, developer friendly. Third party and Linear-managed MCP repositories exist."
+      },
+      {
+        "app": "Asana",
+        "website": "",
+        "notes": "Instant developer account registration. Easy token generation."
+      },
+      {
+        "app": "ClickUp",
+        "website": "",
+        "notes": "Very easy, developer credentials generated inside standard accounts."
+      },
+      {
+        "app": "Coda",
+        "website": "",
+        "notes": "Very clean JSON REST endpoints. Easy user setup."
+      },
+      {
+        "app": "Harvest",
+        "website": "",
+        "notes": "Personal access tokens can be created in a developer console."
+      },
+      {
+        "app": "Stripe",
+        "website": "",
+        "notes": "Stripe has the industry-standard developer experience. Test keys are generated instantly. Third-party MCP exists."
+      },
+      {
+        "app": "Plaid",
+        "website": "",
+        "notes": "Sandbox access is free and instantly self-serve, allowing testing of financial data mocks."
+      },
+      {
+        "app": "Binance",
+        "website": "",
+        "notes": "Free and instantly accessible. Highly buildable."
+      },
+      {
+        "app": "Reducto",
+        "website": "",
+        "notes": "Very straightforward API for PDF layout analysis. Self-serve keys."
+      },
+      {
+        "app": "YouTube Transcript",
+        "website": "",
+        "notes": "Alternative to unofficial scraping scripts. Straightforward REST."
+      }
+    ],
+    "outreach": [
+      {
+        "app": "DealCloud",
+        "website": "",
+        "notes": "Not self-serve. Needs formal corporate access or client-side tenant details."
+      },
+      {
+        "app": "Gladly",
+        "website": "",
+        "notes": "Gated developer access. No self-serve trial setup for testing."
+      },
+      {
+        "app": "Google Ads",
+        "website": "",
+        "notes": "Very difficult for individual developers or generic agents to access without a corporate account."
+      },
+      {
+        "app": "Meta Ads",
+        "website": "",
+        "notes": "Strict API limits, development tier is available but very limited."
+      },
+      {
+        "app": "LinkedIn Ads",
+        "website": "",
+        "notes": "LinkedIn Ads API access is notorious for being hard to obtain for small devs."
+      },
+      {
+        "app": "Salesforce Commerce Cloud",
+        "website": "",
+        "notes": "Very gated. Not accessible to indie developers or small agents."
+      },
+      {
+        "app": "Amazon Selling Partner API",
+        "website": "",
+        "notes": "Highly secure and strict. Sandbox is available but registration blocker is huge."
+      },
+      {
+        "app": "Fanbasis",
+        "website": "",
+        "notes": "Consumer/creator facing platform. Integration requires partnership outreach."
+      },
+      {
+        "app": "Waterfall.io",
+        "website": "",
+        "notes": "Not buildable without direct support or updated domain details."
+      },
+      {
+        "app": "Paygent Connect",
+        "website": "",
+        "notes": "Legacy or specific B2B system. Lacks open developer platform."
+      },
+      {
+        "app": "iPayX",
+        "website": "",
+        "notes": "Highly corporate. Documentation is gated behind merchant contracts."
+      },
+      {
+        "app": "PitchBook",
+        "website": "",
+        "notes": "Very expensive and strictly commercial. No public sandbox."
+      },
+      {
+        "app": "NotebookLM",
+        "website": "",
+        "notes": "Consumers must use the web UI. There is no official developer API."
+      },
+      {
+        "app": "Otter AI",
+        "website": "",
+        "notes": "API access is gated. Standard users cannot generate tokens."
+      },
+      {
+        "app": "Fathom",
+        "website": "",
+        "notes": "Fathom provides webhooks to premium users, but API is gated."
+      },
+      {
+        "app": "Consensus",
+        "website": "",
+        "notes": "Commercial integrations are handled manually. No self-serve API."
+      },
+      {
+        "app": "Devin",
+        "website": "",
+        "notes": "Gated. Only accessible to clients with beta access keys."
+      },
+      {
+        "app": "Grain",
+        "website": "",
+        "notes": "B2B partnership gating is in place."
+      }
+    ],
+    "low_priority": []
+  }
+}

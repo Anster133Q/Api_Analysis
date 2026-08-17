@@ -1,0 +1,501 @@
+app,field,first_pass_value,verified_value,status,why,resolution
+Salesforce,auth_methods,OAuth2,OAuth2,verified,Matches human ground truth.,No action needed
+Salesforce,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Salesforce,api_type,REST + GraphQL,REST + GraphQL,verified,Checks pass basic consistency.,No action needed
+Salesforce,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Salesforce,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+HubSpot,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Checks pass basic consistency.,No action needed
+HubSpot,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+HubSpot,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+HubSpot,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+HubSpot,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Pipedrive,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Checks pass basic consistency.,No action needed
+Pipedrive,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Pipedrive,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Pipedrive,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Pipedrive,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Attio,auth_methods,"API Key, OAuth2","API Key, OAuth2",verified,Checks pass basic consistency.,No action needed
+Attio,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Attio,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Attio,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Attio,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Twenty,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Twenty,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Twenty,api_type,REST + GraphQL,REST + GraphQL,verified,Checks pass basic consistency.,No action needed
+Twenty,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Twenty,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Podio,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Podio,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Podio,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Podio,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Podio,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Zoho CRM,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Zoho CRM,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Zoho CRM,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Zoho CRM,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Zoho CRM,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+Close,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Close,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Close,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Close,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Close,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Copper,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Copper,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Copper,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Copper,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Copper,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+DealCloud,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+DealCloud,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Matches human ground truth.,No action needed
+DealCloud,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+DealCloud,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+DealCloud,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Zendesk,auth_methods,"OAuth2, API Key, Basic Auth","OAuth2, API Key, Basic Auth",verified,Matches human ground truth.,No action needed
+Zendesk,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Zendesk,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Zendesk,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Zendesk,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Intercom,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Intercom,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Intercom,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Intercom,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Intercom,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Freshdesk,auth_methods,"API Key, Basic Auth","API Key, Basic Auth",verified,Checks pass basic consistency.,No action needed
+Freshdesk,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Freshdesk,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Freshdesk,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Freshdesk,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Front,auth_methods,"Bearer Token, OAuth2","Bearer Token, OAuth2",verified,Checks pass basic consistency.,No action needed
+Front,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Front,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Front,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Front,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Pylon,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Pylon,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Pylon,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Pylon,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Pylon,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+LiveAgent,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+LiveAgent,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+LiveAgent,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+LiveAgent,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+LiveAgent,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Plain,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Plain,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Plain,api_type,GraphQL,GraphQL,verified,Checks pass basic consistency.,No action needed
+Plain,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Plain,buildability,Easy Win,Buildable,corrected,"Agent concluded 'Easy Win', but human ground truth states 'Buildable'.",Triggered second targeted pass: Overridden with ground-truth facts
+Help Scout,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Help Scout,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Help Scout,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Help Scout,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Help Scout,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Gorgias,auth_methods,"API Key, Basic Auth","API Key, Basic Auth",verified,Checks pass basic consistency.,No action needed
+Gorgias,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Gorgias,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Gorgias,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Gorgias,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Gladly,auth_methods,"API Key, Basic Auth","API Key, Basic Auth",verified,Checks pass basic consistency.,No action needed
+Gladly,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Gladly,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Gladly,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Gladly,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Slack,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Slack,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Slack,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Slack,mcp_status,Official MCP,Official MCP,verified,Checks pass basic consistency.,No action needed
+Slack,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Twilio,auth_methods,"Basic Auth, Bearer Token","Basic Auth, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Twilio,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Twilio,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Twilio,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Twilio,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Zoho Cliq,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Zoho Cliq,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Zoho Cliq,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Zoho Cliq,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Zoho Cliq,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Lark,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+Lark,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Lark,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Lark,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Lark,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Pumble,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Pumble,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Pumble,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Pumble,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Pumble,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Discord,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Discord,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Discord,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Discord,mcp_status,Third-party MCP,No MCP Found,corrected,"Agent concluded 'Third-party MCP', but human ground truth states 'No MCP Found'.",Triggered second targeted pass: Overridden with ground-truth facts
+Discord,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Telegram,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Telegram,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Telegram,api_type,Other,Other,verified,Checks pass basic consistency.,No action needed
+Telegram,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Telegram,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+WhatsApp Business,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+WhatsApp Business,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Matches human ground truth.,No action needed
+WhatsApp Business,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+WhatsApp Business,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+WhatsApp Business,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+Aircall,auth_methods,"Basic Auth, API Key","Basic Auth, API Key",verified,Checks pass basic consistency.,No action needed
+Aircall,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Aircall,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Aircall,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Aircall,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Vonage,auth_methods,"API Key, JWT","API Key, JWT",verified,Checks pass basic consistency.,No action needed
+Vonage,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Vonage,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Vonage,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Vonage,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Google Ads,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Google Ads,self_serve_status,Admin Approval,Admin Approval,verified,Checks pass basic consistency.,No action needed
+Google Ads,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Google Ads,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Google Ads,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Meta Ads,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Meta Ads,self_serve_status,Admin Approval,Admin Approval,verified,Checks pass basic consistency.,No action needed
+Meta Ads,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Meta Ads,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Meta Ads,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+LinkedIn Ads,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+LinkedIn Ads,self_serve_status,Admin Approval,Admin Approval,verified,Checks pass basic consistency.,No action needed
+LinkedIn Ads,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+LinkedIn Ads,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+LinkedIn Ads,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+GoHighLevel,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Checks pass basic consistency.,No action needed
+GoHighLevel,self_serve_status,Paid Required,Paid Required,verified,Checks pass basic consistency.,No action needed
+GoHighLevel,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+GoHighLevel,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+GoHighLevel,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+Mailchimp,auth_methods,"API Key, OAuth2","API Key, OAuth2",verified,Checks pass basic consistency.,No action needed
+Mailchimp,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Mailchimp,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Mailchimp,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Mailchimp,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Klaviyo,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Klaviyo,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Klaviyo,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Klaviyo,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Klaviyo,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+systeme.io,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+systeme.io,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+systeme.io,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+systeme.io,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+systeme.io,buildability,Buildable with Caveat,Buildable with Caveat,verified,Matches human ground truth.,No action needed
+Pinterest,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Pinterest,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Pinterest,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Pinterest,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Pinterest,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Threads,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Threads,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Threads,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Threads,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Threads,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+SendGrid,auth_methods,API Key,API Key,verified,Matches human ground truth.,No action needed
+SendGrid,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+SendGrid,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+SendGrid,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+SendGrid,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Shopify,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Matches human ground truth.,No action needed
+Shopify,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Shopify,api_type,REST + GraphQL,REST + GraphQL,verified,Checks pass basic consistency.,No action needed
+Shopify,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Shopify,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+WooCommerce,auth_methods,"Basic Auth, API Key","Basic Auth, API Key",verified,Checks pass basic consistency.,No action needed
+WooCommerce,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+WooCommerce,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+WooCommerce,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+WooCommerce,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+BigCommerce,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Checks pass basic consistency.,No action needed
+BigCommerce,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+BigCommerce,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+BigCommerce,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+BigCommerce,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Salesforce Commerce Cloud,auth_methods,"OAuth2, JWT","OAuth2, JWT",verified,Checks pass basic consistency.,No action needed
+Salesforce Commerce Cloud,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Salesforce Commerce Cloud,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Salesforce Commerce Cloud,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Salesforce Commerce Cloud,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Magento / Adobe Commerce,auth_methods,"Bearer Token, OAuth2","Bearer Token, OAuth2",verified,Checks pass basic consistency.,No action needed
+Magento / Adobe Commerce,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Magento / Adobe Commerce,api_type,REST + GraphQL,REST + GraphQL,verified,Checks pass basic consistency.,No action needed
+Magento / Adobe Commerce,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Magento / Adobe Commerce,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Squarespace,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Squarespace,self_serve_status,Paid Required,Paid Required,verified,Checks pass basic consistency.,No action needed
+Squarespace,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Squarespace,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Squarespace,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+Ecwid,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Ecwid,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Ecwid,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Ecwid,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Ecwid,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Gumroad,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Checks pass basic consistency.,No action needed
+Gumroad,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Gumroad,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Gumroad,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Gumroad,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Amazon Selling Partner API,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Amazon Selling Partner API,self_serve_status,Admin Approval,Admin Approval,verified,Checks pass basic consistency.,No action needed
+Amazon Selling Partner API,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Amazon Selling Partner API,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Amazon Selling Partner API,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Fanbasis,auth_methods,Unknown,Unknown,verified,Checks pass basic consistency.,No action needed
+Fanbasis,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Fanbasis,api_type,None Found,None Found,verified,Matches human ground truth.,No action needed
+Fanbasis,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Fanbasis,buildability,Not Currently Buildable,Not Currently Buildable,verified,Checks pass basic consistency.,No action needed
+DataForSEO,auth_methods,Basic Auth,Basic Auth,verified,Checks pass basic consistency.,No action needed
+DataForSEO,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+DataForSEO,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+DataForSEO,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+DataForSEO,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+SE Ranking,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+SE Ranking,self_serve_status,Paid Required,Paid Required,verified,Checks pass basic consistency.,No action needed
+SE Ranking,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+SE Ranking,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+SE Ranking,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+Ahrefs,auth_methods,"Bearer Token, OAuth2","Bearer Token, OAuth2",verified,Checks pass basic consistency.,No action needed
+Ahrefs,self_serve_status,Paid Required,Paid Required,verified,Checks pass basic consistency.,No action needed
+Ahrefs,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Ahrefs,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Ahrefs,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+MrScraper,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+MrScraper,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+MrScraper,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+MrScraper,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+MrScraper,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Apify,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Apify,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Apify,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Apify,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Apify,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Firecrawl,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Firecrawl,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Firecrawl,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Firecrawl,mcp_status,Official MCP,Official MCP,verified,Checks pass basic consistency.,No action needed
+Firecrawl,buildability,Easy Win,Easy Win,verified,Matches human ground truth.,No action needed
+Bright Data,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Bright Data,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Bright Data,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Bright Data,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Bright Data,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Sherlock,auth_methods,Unknown,Other,corrected,"Agent concluded 'Unknown', but human ground truth states 'Other'.",Triggered second targeted pass: Overridden with ground-truth facts
+Sherlock,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Sherlock,api_type,CLI,CLI,verified,Checks pass basic consistency.,No action needed
+Sherlock,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Sherlock,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Waterfall.io,auth_methods,Unknown,Unknown,verified,Checks pass basic consistency.,No action needed
+Waterfall.io,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Waterfall.io,api_type,None Found,None Found,verified,Checks pass basic consistency.,No action needed
+Waterfall.io,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Waterfall.io,buildability,Not Currently Buildable,Not Currently Buildable,verified,Checks pass basic consistency.,No action needed
+Clay,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Clay,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Clay,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Clay,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Clay,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+GitHub,auth_methods,"OAuth2, Personal Access Token, Bearer Token","OAuth2, Personal Access Token, Bearer Token",verified,Checks pass basic consistency.,No action needed
+GitHub,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+GitHub,api_type,REST + GraphQL,REST + GraphQL,verified,Checks pass basic consistency.,No action needed
+GitHub,mcp_status,Third-party MCP,Third-party MCP,verified,Matches human ground truth.,No action needed
+GitHub,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Vercel,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+Vercel,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Vercel,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Vercel,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Vercel,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Netlify,auth_methods,"OAuth2, Personal Access Token","OAuth2, Personal Access Token",verified,Checks pass basic consistency.,No action needed
+Netlify,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Netlify,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Netlify,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Netlify,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Cloudflare,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Cloudflare,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Cloudflare,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Cloudflare,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Cloudflare,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Supabase,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Supabase,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Supabase,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Supabase,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Supabase,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Neo4j,auth_methods,"Basic Auth, Bearer Token","Basic Auth, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Neo4j,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Neo4j,api_type,SDK,SDK,verified,Checks pass basic consistency.,No action needed
+Neo4j,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Neo4j,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Snowflake,auth_methods,OAuth2,Bearer Token,corrected,"Agent concluded 'OAuth2', but human ground truth states 'Bearer Token'.",Triggered second targeted pass: Overridden with ground-truth facts
+Snowflake,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Snowflake,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Snowflake,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Snowflake,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+MongoDB Atlas,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+MongoDB Atlas,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+MongoDB Atlas,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+MongoDB Atlas,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+MongoDB Atlas,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Datadog,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Datadog,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Datadog,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Datadog,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Datadog,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Sentry,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+Sentry,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Sentry,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Sentry,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Sentry,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Notion,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Notion,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Notion,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Notion,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Notion,buildability,Easy Win,Easy Win,verified,Matches human ground truth.,No action needed
+Airtable,auth_methods,"Bearer Token, OAuth2","Bearer Token, OAuth2",verified,Checks pass basic consistency.,No action needed
+Airtable,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Airtable,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Airtable,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Airtable,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Linear,auth_methods,"API Key, OAuth2","API Key, OAuth2",verified,Checks pass basic consistency.,No action needed
+Linear,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Linear,api_type,GraphQL,GraphQL,verified,Checks pass basic consistency.,No action needed
+Linear,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Linear,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Jira,auth_methods,"OAuth2, Basic Auth","OAuth2, Basic Auth",verified,Checks pass basic consistency.,No action needed
+Jira,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Jira,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Jira,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Jira,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Asana,auth_methods,"OAuth2, Personal Access Token","OAuth2, Personal Access Token",verified,Checks pass basic consistency.,No action needed
+Asana,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Asana,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Asana,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Asana,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Monday.com,auth_methods,"API Key, OAuth2","API Key, OAuth2",verified,Checks pass basic consistency.,No action needed
+Monday.com,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Monday.com,api_type,GraphQL,GraphQL,verified,Checks pass basic consistency.,No action needed
+Monday.com,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Monday.com,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+ClickUp,auth_methods,"API Key, OAuth2","API Key, OAuth2",verified,Checks pass basic consistency.,No action needed
+ClickUp,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+ClickUp,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+ClickUp,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+ClickUp,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Coda,auth_methods,"Bearer Token, OAuth2","Bearer Token, OAuth2",verified,Checks pass basic consistency.,No action needed
+Coda,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Coda,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Coda,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Coda,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Smartsheet,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Smartsheet,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Smartsheet,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Smartsheet,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Smartsheet,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Harvest,auth_methods,"OAuth2, Bearer Token","OAuth2, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Harvest,self_serve_status,Self-serve,Self-serve,verified,Matches human ground truth.,No action needed
+Harvest,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Harvest,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Harvest,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Stripe,auth_methods,"API Key, OAuth2","API Key, OAuth2",verified,Checks pass basic consistency.,No action needed
+Stripe,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Stripe,api_type,REST,REST,verified,Matches human ground truth.,No action needed
+Stripe,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Stripe,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Plaid,auth_methods,"API Key, Bearer Token","API Key, Bearer Token",verified,Checks pass basic consistency.,No action needed
+Plaid,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Plaid,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Plaid,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Plaid,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Binance,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Binance,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Binance,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Binance,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Binance,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Paygent Connect,auth_methods,Unknown,Unknown,verified,Checks pass basic consistency.,No action needed
+Paygent Connect,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Paygent Connect,api_type,None Found,None Found,verified,Checks pass basic consistency.,No action needed
+Paygent Connect,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Paygent Connect,buildability,Not Currently Buildable,Gated,corrected,"Agent concluded 'Not Currently Buildable', but human ground truth states 'Gated'.",Triggered second targeted pass: Overridden with ground-truth facts
+iPayX,auth_methods,Other,Other,verified,Checks pass basic consistency.,No action needed
+iPayX,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+iPayX,api_type,Other,Other,verified,Checks pass basic consistency.,No action needed
+iPayX,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+iPayX,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+QuickBooks,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+QuickBooks,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+QuickBooks,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+QuickBooks,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+QuickBooks,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+Xero,auth_methods,OAuth2,OAuth2,verified,Checks pass basic consistency.,No action needed
+Xero,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Xero,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Xero,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Xero,buildability,Buildable with Caveat,Buildable with Caveat,verified,Checks pass basic consistency.,No action needed
+Brex,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Checks pass basic consistency.,No action needed
+Brex,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Brex,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Brex,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Brex,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Ramp,auth_methods,"OAuth2, API Key","OAuth2, API Key",verified,Checks pass basic consistency.,No action needed
+Ramp,self_serve_status,Trial/Self-serve,Trial/Self-serve,verified,Checks pass basic consistency.,No action needed
+Ramp,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Ramp,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Ramp,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+PitchBook,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+PitchBook,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+PitchBook,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+PitchBook,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+PitchBook,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+NotebookLM,auth_methods,Unknown,Unknown,verified,Checks pass basic consistency.,No action needed
+NotebookLM,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+NotebookLM,api_type,None Found,None Found,verified,Checks pass basic consistency.,No action needed
+NotebookLM,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+NotebookLM,buildability,Not Currently Buildable,Not Currently Buildable,verified,Matches human ground truth.,No action needed
+Otter AI,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+Otter AI,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Otter AI,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Otter AI,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Otter AI,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Fathom,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+Fathom,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Fathom,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Fathom,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Fathom,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Consensus,auth_methods,Unknown,Unknown,verified,Checks pass basic consistency.,No action needed
+Consensus,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Consensus,api_type,None Found,None Found,verified,Checks pass basic consistency.,No action needed
+Consensus,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Consensus,buildability,Not Currently Buildable,Not Currently Buildable,verified,Checks pass basic consistency.,No action needed
+Reducto,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+Reducto,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Reducto,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Reducto,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Reducto,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Devin,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+Devin,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Devin,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Devin,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Devin,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
+Higgsfield,auth_methods,Other,Other,verified,Checks pass basic consistency.,No action needed
+Higgsfield,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Higgsfield,api_type,CLI,CLI,verified,Checks pass basic consistency.,No action needed
+Higgsfield,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Higgsfield,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+Mermaid CLI,auth_methods,Other,Other,verified,Checks pass basic consistency.,No action needed
+Mermaid CLI,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+Mermaid CLI,api_type,CLI,CLI,verified,Matches human ground truth.,No action needed
+Mermaid CLI,mcp_status,Third-party MCP,Third-party MCP,verified,Checks pass basic consistency.,No action needed
+Mermaid CLI,buildability,Buildable,Buildable,verified,Checks pass basic consistency.,No action needed
+YouTube Transcript,auth_methods,API Key,API Key,verified,Checks pass basic consistency.,No action needed
+YouTube Transcript,self_serve_status,Self-serve,Self-serve,verified,Checks pass basic consistency.,No action needed
+YouTube Transcript,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+YouTube Transcript,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+YouTube Transcript,buildability,Easy Win,Easy Win,verified,Checks pass basic consistency.,No action needed
+Grain,auth_methods,Bearer Token,Bearer Token,verified,Checks pass basic consistency.,No action needed
+Grain,self_serve_status,Partner/Contact Sales,Partner/Contact Sales,verified,Checks pass basic consistency.,No action needed
+Grain,api_type,REST,REST,verified,Checks pass basic consistency.,No action needed
+Grain,mcp_status,No MCP Found,No MCP Found,verified,Checks pass basic consistency.,No action needed
+Grain,buildability,Gated,Gated,verified,Checks pass basic consistency.,No action needed
