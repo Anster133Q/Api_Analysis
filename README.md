@@ -6,6 +6,36 @@ The system researches developer credentials, auth patterns, public APIs, self-se
 
 ---
 
+## Quick Start: Run the Agent
+
+Run these commands from the project root:
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment and install dependencies:
+
+```powershell
+# Windows PowerShell
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Copy `.env.example` to `.env`, then run the complete pipeline using the free deterministic data mode:
+
+```powershell
+python main.py --fallback
+```
+
+The generated dashboard is available at `output/index.html`. To run live LLM research instead, configure the provider and API key in `.env`, then use:
+
+```powershell
+python main.py --llm --start 1 --end 5
+```
+
+---
+
 ## 1. Project Overview
 
 Composio connects AI agents to external applications via toolkits. Before building integrations, Product Ops analysts must evaluate:
@@ -109,8 +139,8 @@ Ensure you have **Python 3.11+** installed.
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/your-username/composio-product-ops-research.git
-   cd composio-product-ops-research
+   git clone https://github.com/Anster133Q/Api_Analysis.git
+   cd Api_Analysis
    ```
 
 2. **Create and Activate a Virtual Environment**
